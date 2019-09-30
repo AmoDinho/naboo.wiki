@@ -10,3 +10,10 @@ https://scotch.io/tutorials/build-an-interactive-command-line-application-with-n
 https://pusher.com/tutorials/node-command-line-app
 
 https://www.freecodecamp.org/news/writing-command-line-applications-in-nodejs-2cf8327eee2/
+
+
+Repos
+
+https://github.com/dkundel/create-project
+
+https://github.com/ammezie/weatherCLI
